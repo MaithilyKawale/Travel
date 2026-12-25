@@ -1,51 +1,12 @@
-<!DOCTYPE html>
-<html>
-
-<head>
-    <title>Home Page</title>
-</head>
-
-<body>
-
-    <table width="100%">
-        <tr>
-            <!-- Logo on Left -->
-            <td align="left" width="20%">
-                <img src="./images/travellogo.png" alt="Travel Logo" height="100px">
-            </td>
-
-            <!-- Heading in Center -->
-            <td align="center" width="60%">
-                <h1>Welcome To Everway</h1>
-            </td>
-
-            <!-- Empty Right Column for balance -->
-            <td width="20%"></td>
-        </tr>
-    </table>
-
-    <hr>
-
-    <!-- Navigation Bar -->
-    <nav align="center">
-        <a href="./index.html">HOME</a>&nbsp;&nbsp;&nbsp;&nbsp;
-        <a href="./pages/about.html">ABOUT</a>&nbsp;&nbsp;&nbsp;&nbsp;
-        <a href="./pages/places.html">PLACES</a>&nbsp;&nbsp;&nbsp;&nbsp;
-        <a href="./pages/goals.html">GOALS</a>&nbsp;&nbsp;&nbsp;&nbsp;
-        <a href="./pages/books.html">BOOKS</a>&nbsp;&nbsp;&nbsp;&nbsp;
-        <a href="./pages/map.html">MAP</a>&nbsp;&nbsp;&nbsp;&nbsp;
-        <label for="booking"></label>
-        <select id="booking" onchange="location = this.value;">
-            <option value="">BOOKING</option>
-            <option value="./flight.html">Flight</option>
-            <option value="./buses.html">Buses</option>
-            <option value="./train.html">Train</option>
-            <option value="./car.html">Car</option>
-        </select>
-    </nav>
-
-    <hr>
-    <img src="./images/homewallpaper.png" width="100%">
-</body>
-
-</html>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10251e"><title>Everway — Discover Incredible India</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="./styles.css"><script defer src="./app.js"></script></head><body>
+<div class="announcement">✦ YOUR NEXT STORY STARTS HERE <span>EXPLORE INDIA, ONE JOURNEY AT A TIME</span></div>
+<header><a class="brand" href="#home"><b>E</b><span>everway<small>TRAVEL • DISCOVER • FEEL</small></span></a><nav id="nav"><a href="#explore">Explore</a><a href="#regions">Regions</a><a href="#stories">Stories</a><a href="#planner">Trip planner</a></nav><div class="head-actions"><button id="savedBtn">♡ <small id="savedCount">0</small></button><a class="nav-cta" href="#explore">Start exploring ↗</a><button id="menuBtn" class="menu">☰</button></div></header>
+<main id="home"><section class="hero"><div class="hero-bg"></div><div class="hero-copy"><div class="eyebrow light">✦ THE INDIA EDITION · 2026</div><h1>Find your way<br>to <em>wonder.</em></h1><p>From Himalayan mornings to coastal sunsets — discover the places, flavours and stories that make India unforgettable.</p><div class="hero-actions"><a class="button lime" href="#explore">Explore destinations ↗</a><a class="light-link" href="#regions">Discover by region ↓</a></div><div class="hero-stats"><div><b>4</b><small>REGIONS</small></div><i></i><div><b>12</b><small>CURATED PLACES</small></div><i></i><div><b>∞</b><small>WAYS TO EXPLORE</small></div></div></div><div class="orbit"><div class="globe"><strong>INDIA</strong><i></i><i></i><i></i></div><span>✧ INCREDIBLE INDIA<br>20° 35' N · 78° 57' E</span></div><div class="hero-foot">SCROLL TO WANDER <span>✳</span> MADE FOR THE CURIOUS</div></section>
+<section class="intro wrap"><div class="eyebrow">✦ NOT JUST A DESTINATION</div><div><h2>India isn't one place.<br>It's <em>a thousand feelings.</em></h2><p>Find a little more than a pin on a map. Meet the legends behind the landmarks, taste the local favourites, and plan enough time to truly take it all in.</p></div></section>
+<section class="regions" id="regions"><div class="wrap"><div class="section-head"><div><div class="eyebrow">✦ FOUR DIRECTIONS, ONE INDIA</div><h2>Where will you <em>wander?</em></h2></div><p>Every corner has a different rhythm.<br>Choose yours and let the journey unfold.</p></div><div class="region-grid"><button class="region east" data-region="East"><small>01 / EAST</small><b>The <em>East</em></b><span>Tea gardens, living roots & timeless temples ↗</span></button><button class="region west" data-region="West"><small>02 / WEST</small><b>The <em>West</em></b><span>Desert colour, royal stories & sea breeze ↗</span></button><button class="region north" data-region="North"><small>03 / NORTH</small><b>The <em>North</em></b><span>Mountain air, old cities & mighty rivers ↗</span></button><button class="region south" data-region="South"><small>04 / SOUTH</small><b>The <em>South</em></b><span>Temple trails, backwaters & tropical shores ↗</span></button></div></div></section>
+<section class="explore wrap" id="explore"><div class="section-head"><div><div class="eyebrow">✦ THE TRAVEL COLLECTION</div><h2>Places worth <em>the journey.</em></h2></div><p>Handpicked destinations with the details<br>that turn a trip into a memory.</p></div><div class="tools"><label class="search">⌕ <input id="search" placeholder="Search places, states, food..."></label><div id="filters"><button class="active" data-filter="All">All places</button><button data-filter="East">East</button><button data-filter="West">West</button><button data-filter="North">North</button><button data-filter="South">South</button></div></div><div class="cards" id="cards"></div><p id="empty" hidden>No destinations found. Try another search.</p></section>
+<section class="story" id="stories"><div class="story-img"></div><div class="story-copy"><div class="eyebrow light">✦ TRAVEL SLOW. FEEL MORE.</div><h2>Every place has<br>a story. <em>Come closer.</em></h2><p>Walk through centuries-old lanes, listen to local legends, share a table of regional food, and leave room for the unexpected. The best travel memories are rarely on the checklist.</p><a class="button outline" href="#explore">Find your story ↗</a></div><div class="stamp">GO<br>BEYOND<br>THE MAP ✳</div></section>
+<section class="planner wrap" id="planner"><div><div class="eyebrow">✦ YOUR JOURNEY, YOUR WAY</div><h2>Make a little<br>room for <em>wonder.</em></h2><p>Pick a place, check the travel essentials and start sketching your next escape.</p><small class="note">✳ Distances are estimates. Confirm routes, hotel availability and local timings before travelling.</small></div><div class="planner-card"><div class="card-top">✳ YOUR MINI TRIP PLANNER <span>01 — 03</span></div><label>DESTINATION</label><select id="place"><option value="">Choose a destination</option></select><div class="fields"><div><label>STARTING CITY</label><input id="origin" value="Pune"></div><div><label>DAYS AVAILABLE</label><select id="days"><option>3</option><option>4</option><option>5</option><option>7</option><option>10</option><option>14</option></select></div></div><button class="button dark" id="build">Build my trip ↗</button><div id="result">Your suggested trip outline will appear here.</div></div></section>
+<section class="info"><div class="wrap info-grid"><div><b>⌖</b><h3>Find your distance</h3><p>Use a starting city to estimate how far your destination is.</p></div><div><b>⌂</b><h3>Stay close to the action</h3><p>Explore nearby hotels and guesthouses with a live map search.</p></div><div><b>◷</b><h3>Give it time</h3><p>Get a realistic suggested number of days, not a rushed checklist.</p></div><div><b>✧</b><h3>Travel with context</h3><p>Discover local dishes, heritage and stories behind each place.</p></div></div></section></main>
+<footer><a class="brand" href="#home"><b>E</b><span>everway<small>TRAVEL • DISCOVER • FEEL</small></span></a><p>Made for curious hearts. Discover India, one story at a time.</p><small>© 2026 EVERWAY • INCREDIBLE INDIA</small></footer>
+<div class="backdrop" id="backdrop" hidden><article class="modal"><button id="close" class="close">×</button><div id="detail"></div></article></div><button id="top" class="top">↑</button></body></html>
