@@ -9,3 +9,5 @@
 .ride-bike{z-index:11;animation-timing-function:cubic-bezier(.45,0,.55,1);filter:drop-shadow(0 7px 5px #071b1744)}
 /* Commit 9: strolling travellers */
 .walkers{z-index:10;white-space:nowrap;animation-timing-function:linear;filter:drop-shadow(0 3px 3px #071b1733)}
+/* Commit 10: compact laptop layouts and viewport refinements */
+@media(min-width:1500px){.destination-grid{grid-template-columns:repeat(5,minmax(0,1fr))}.destination img{height:125px}}@media(max-height:700px) and (min-width:721px){.view{padding-top:17px;padding-bottom:12px}.home-hero{height:calc(100% - 100px)}.home-shortcuts{height:88px}.destination img{height:90px}.destination-copy{padding:7px 9px}.destination-copy p{display:none}.explore-layout{height:calc(100% - 130px)}}
