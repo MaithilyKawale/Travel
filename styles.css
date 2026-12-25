@@ -7,3 +7,5 @@
 .drive-car{z-index:11;animation-timing-function:linear;transform-origin:center bottom}.drive-car:after{content:'';position:absolute;left:5px;right:5px;bottom:-3px;height:4px;border-radius:50%;background:#071b1744;filter:blur(3px)}
 /* Commit 8: moving motorcycle */
 .ride-bike{z-index:11;animation-timing-function:cubic-bezier(.45,0,.55,1);filter:drop-shadow(0 7px 5px #071b1744)}
+/* Commit 9: strolling travellers */
+.walkers{z-index:10;white-space:nowrap;animation-timing-function:linear;filter:drop-shadow(0 3px 3px #071b1733)}
