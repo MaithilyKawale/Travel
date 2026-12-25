@@ -5,3 +5,5 @@
 .fly-plane{z-index:12;text-shadow:0 2px 8px #0b1b1655;animation-timing-function:ease-in-out}.fly-plane:after{content:'';position:absolute;width:70px;height:1px;background:linear-gradient(90deg,transparent,#e8f4bd88);left:-65px;top:50%}
 /* Commit 7: little road-trip car motion */
 .drive-car{z-index:11;animation-timing-function:linear;transform-origin:center bottom}.drive-car:after{content:'';position:absolute;left:5px;right:5px;bottom:-3px;height:4px;border-radius:50%;background:#071b1744;filter:blur(3px)}
+/* Commit 8: moving motorcycle */
+.ride-bike{z-index:11;animation-timing-function:cubic-bezier(.45,0,.55,1);filter:drop-shadow(0 7px 5px #071b1744)}
